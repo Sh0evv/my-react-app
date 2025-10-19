@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+.bg {
+	background-image: url('./assets/photo_2025-10-19_15-16-17.jpg');
+	height: 100vh;
+	background-size: cover;
+}
